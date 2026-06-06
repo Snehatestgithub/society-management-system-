@@ -1,0 +1,6 @@
+{
+  "name": "Society Management System",
+  "description": "A comprehensive administration and resident portal for residential communities, supporting visitor management, complaints, billing, notices, facility booking, and analytical reporting.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
